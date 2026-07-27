@@ -1,24 +1,22 @@
 # Zain Badarneh Portfolio
 
-A responsive one-page portfolio for Zain Badarneh, Journalist & Media Specialist.
+Responsive one-page portfolio built with plain HTML, CSS, and JavaScript.
+
+## Update the existing GitHub Pages website
+
+Copy all files into the existing `WEB` repository folder, replacing the old files. Then run:
+
+```powershell
+git add .
+git commit -m "Fix portfolio design and responsiveness"
+git push origin main
+```
+
+GitHub Pages will redeploy automatically.
 
 ## Files
 
 - `index.html` — website content
-- `style.css` — responsive design and animations
-- `script.js` — navigation, reveal effects, and subtle portrait interaction
-- `assets/zain-profile.jpg` — profile image extracted from Zain's CV
-
-## GitHub Pages deployment
-
-1. Copy all files into the repository root.
-2. Commit and push to the `main` branch.
-3. In GitHub: **Settings → Pages → Deploy from a branch → main → /(root)**.
-
-## Update commands
-
-```powershell
-git add .
-git commit -m "Redesign portfolio and add CV content"
-git push origin main
-```
+- `style.css` — design and responsive layout
+- `script.js` — mobile menu and reveal animations
+- `assets/zain-profile.jpg` — profile image
