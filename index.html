@@ -3,23 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio website for Zain Badarneh, specializing in social media and public relations." />
-  <meta name="theme-color" content="#6f385d" />
-  <meta property="og:title" content="Zain Badarneh | Social Media & Public Relations" />
-  <meta property="og:description" content="Personal portfolio for Zain Badarneh — social media, communications, and public relations." />
+  <meta name="description" content="Portfolio of Zain Badarneh, a journalist and media specialist focused on content, social media, public relations, and digital marketing." />
+  <meta name="theme-color" content="#8f4d69" />
+  <meta property="og:title" content="Zain Badarneh | Journalist & Media Specialist" />
+  <meta property="og:description" content="Journalism, content creation, social media, public relations, and digital marketing." />
   <meta property="og:type" content="website" />
-  <title>Zain Badarneh | Social Media & Public Relations</title>
+  <meta property="og:image" content="assets/zain-profile.jpg" />
+  <title>Zain Badarneh | Journalist & Media Specialist</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="page-noise" aria-hidden="true"></div>
+
   <header class="site-header" id="top">
     <nav class="navbar container" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Zain Badarneh home">
-        <span class="brand-mark">ZB</span>
-        <span>Zain Badarneh</span>
+        <span class="brand-flower" aria-hidden="true">✦</span>
+        <span class="brand-name">Zain <em>Badarneh</em></span>
       </a>
 
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
@@ -29,206 +33,241 @@
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="mailto:badarnehzain@gmail.com">Let's Talk</a>
+        <a href="#training">Training</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Let’s Connect</a>
       </div>
     </nav>
   </header>
 
   <main>
     <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-decoration hero-flower-one" aria-hidden="true">✿</div>
+      <div class="hero-decoration hero-flower-two" aria-hidden="true">✦</div>
+
       <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> Social Media & Public Relations</p>
-        <h1 id="hero-title">Creating messages that <em>connect</em> people and brands.</h1>
+        <p class="eyebrow"><span></span> Journalist · Media Specialist</p>
+        <h1 id="hero-title">Stories made to be <em>seen, felt</em> & remembered.</h1>
         <p class="hero-description">
-          I’m Zain Badarneh, focused on social media, public relations, and thoughtful communication that builds meaningful audience relationships.
+          I’m Zain Badarneh — a journalism and mass communication graduate passionate about news editing, content creation, social media, public relations, and meaningful storytelling.
         </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#contact">Contact Me</a>
-          <a class="button button-secondary" href="#expertise">Explore My Focus</a>
+          <a class="button button-primary" href="#experience">Explore My Journey <span>↗</span></a>
+          <a class="button button-secondary" href="mailto:badarnehzain@gmail.com">Email Me</a>
         </div>
-        <div class="availability">
-          <span class="status-dot" aria-hidden="true"></span>
-          Available for opportunities and collaborations
+
+        <div class="hero-facts" aria-label="Quick facts">
+          <div><strong>2023</strong><span>BJMC Graduate</span></div>
+          <div><strong>100h</strong><span>Media Training</span></div>
+          <div><strong>AR · EN</strong><span>Languages</span></div>
         </div>
       </div>
 
-      <div class="hero-visual reveal" aria-label="Decorative portrait monogram for Zain Badarneh">
-        <div class="visual-orbit orbit-one"></div>
-        <div class="visual-orbit orbit-two"></div>
-        <div class="portrait-card">
-          <!-- Replace assets/profile-image.jpg with Zain's real profile photo. Keep the same file name. -->
-          <img class="portrait-image" src="assets/profile-image.jpg" alt="Profile portrait of Zain Badarneh" />
-          <div class="portrait-overlay" aria-hidden="true"></div>
-          <div class="portrait-label">
-            <strong>Zain Badarneh</strong>
-            <span>Communication • Creativity • Connection</span>
+      <div class="hero-visual reveal">
+        <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+        <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+        <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+        <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+
+        <figure class="portrait-frame">
+          <div class="portrait-inner">
+            <img src="assets/zain-profile.jpg" alt="Portrait of Zain Badarneh" />
           </div>
+          <figcaption>
+            <strong>Zain Badarneh</strong>
+            <span>Based in Amman, Jordan</span>
+          </figcaption>
+        </figure>
+
+        <div class="floating-card floating-role">
+          <span class="mini-icon">✦</span>
+          <div><small>Focus</small><strong>Media · PR · Digital</strong></div>
         </div>
-        <div class="floating-note note-one">Ideas into stories</div>
-        <div class="floating-note note-two">Stories into impact</div>
+        <div class="floating-card floating-quote">“Curiosity turns information into stories.”</div>
       </div>
     </section>
 
-    <section class="about section" id="about">
+    <section class="marquee" aria-label="Professional focus">
+      <div class="marquee-track">
+        <span>News Editing</span><b>✦</b><span>Content Creation</span><b>✦</b><span>Social Media</span><b>✦</b><span>Public Relations</span><b>✦</b><span>SEO</span><b>✦</b><span>Digital Marketing</span><b>✦</b>
+        <span>News Editing</span><b>✦</b><span>Content Creation</span><b>✦</b><span>Social Media</span><b>✦</b><span>Public Relations</span><b>✦</b><span>SEO</span><b>✦</b><span>Digital Marketing</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
       <div class="container about-grid">
         <div class="section-heading reveal">
-          <p class="eyebrow"><span></span> About Me</p>
-          <h2>Communication with clarity, creativity, and purpose.</h2>
+          <p class="eyebrow"><span></span> My Story</p>
+          <h2>Media with curiosity, credibility, and a human touch.</h2>
         </div>
-        <div class="about-content reveal">
-          <p>
-            My academic focus is Social Media and Public Relations. I’m interested in how strong content, consistent messaging, and audience understanding can shape a positive public image.
+
+        <div class="about-card reveal">
+          <p class="lead">
+            I developed strong news-editing skills through my studies and practical training at Al Mamlaka TV, where I gained a closer understanding of the professional media environment.
           </p>
           <p>
-            I value clear communication, creative thinking, and building authentic connections across digital platforms and real-world communities.
+            My interests extend beyond editing into content preparation, production, digital marketing, and audience-focused communication. I enjoy researching ideas, shaping clear messages, and presenting stories in ways that feel relevant and engaging.
           </p>
-          <div class="quick-facts">
-            <div>
-              <span>Major</span>
-              <strong>Social Media & Public Relations</strong>
+          <div class="signature">Zain <span>✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow"><span></span> Work Experience</p>
+          <h2>Where learning became real newsroom experience.</h2>
+        </div>
+
+        <article class="experience-card reveal">
+          <div class="experience-side">
+            <span class="experience-year">2022</span>
+            <span class="experience-period">31 Oct — 30 Nov</span>
+          </div>
+
+          <div class="experience-main">
+            <div class="experience-topline">
+              <div>
+                <p class="role-label">News Editor Trainee</p>
+                <h3>Al Mamlaka TV</h3>
+              </div>
+              <span class="location-pill">Amman, Jordan</span>
             </div>
-            <div>
-              <span>Based in</span>
-              <strong>Jordan</strong>
+
+            <p class="experience-summary">
+              Trained in newsroom research, editing, verification, and editorial quality while preparing content for different media platforms.
+            </p>
+
+            <div class="experience-list">
+              <div><span>01</span><p>Produced and edited news articles, reports, and feature content for multiple platforms.</p></div>
+              <div><span>02</span><p>Researched current information and verified facts and sources to support credible news coverage.</p></div>
+              <div><span>03</span><p>Applied grammar, style, journalistic standards, and editorial policies during content preparation.</p></div>
+              <div><span>04</span><p>Crafted clear, engaging headlines designed to capture audience attention.</p></div>
             </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section story-section" id="project">
+      <div class="container story-grid">
+        <div class="story-copy reveal">
+          <p class="eyebrow light"><span></span> Graduation Project</p>
+          <h2>Women, craft, self-reliance & tourism in Ajloun.</h2>
+          <p>
+            My graduation project explored three community initiatives that challenge the stigma surrounding women’s work. It highlighted how handmade natural crafts can support women’s independence while creating distinctive tourism experiences.
+          </p>
+        </div>
+
+        <div class="story-cards reveal" aria-label="Initiatives featured in the graduation project">
+          <article><span>01</span><h3>Biscuit House</h3><p>Local craft, hospitality, and women-led production.</p></article>
+          <article><span>02</span><h3>Soap House</h3><p>Natural handmade products rooted in place and tradition.</p></article>
+          <article><span>03</span><h3>Calligraphy House</h3><p>Artistic heritage presented as a memorable visitor experience.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section training" id="training">
+      <div class="container">
+        <div class="section-heading split reveal">
+          <div>
+            <p class="eyebrow"><span></span> Education & Training</p>
+            <h2>Building a wider creative media toolkit.</h2>
+          </div>
+          <p>Academic preparation strengthened by practical media, speaking, marketing, SEO, and AI-focused training.</p>
+        </div>
+
+        <div class="training-grid">
+          <article class="training-card featured reveal">
+            <span class="card-kicker">Bachelor’s Degree</span>
+            <h3>Journalism & Mass Communication</h3>
+            <p>Middle East University</p>
+            <div class="card-meta"><span>2019 — 2023</span><span>Amman, Jordan</span></div>
+          </article>
+
+          <article class="training-card reveal">
+            <span class="card-kicker">Professional Training</span>
+            <h3>Social Media Marketing & SEO with AI Integration</h3>
+            <p>SAE Institute Amman — Creative Media</p>
+            <div class="card-tags"><span>SEO</span><span>AI Tools</span><span>Paid Ads</span></div>
+          </article>
+
+          <article class="training-card reveal">
+            <span class="card-kicker">Media School</span>
+            <h3>100-Hour Media Program</h3>
+            <p>Luminus Technical University College (LTUC)</p>
+            <div class="card-meta"><span>2026</span><span>100 Hours</span></div>
+          </article>
+
+          <article class="training-card reveal">
+            <span class="card-kicker">Certificate</span>
+            <h3>Radio & Television Speaking</h3>
+            <p>Middle East University</p>
+            <div class="card-meta"><span>17 Apr — 8 May 2021</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container skills-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> Skills</p>
+          <h2>A mix of editorial thinking and digital creativity.</h2>
+          <p>My skill set combines content quality, platform awareness, visual tools, and audience understanding.</p>
+        </div>
+
+        <div class="skills-panel reveal">
+          <div class="skill-group">
+            <h3>Media & Marketing</h3>
+            <div class="skill-cloud">
+              <span>News Editing</span><span>Content Creation</span><span>Copywriting</span><span>Social Media Marketing</span><span>SEO</span><span>Digital Strategy</span><span>Paid Campaigns</span><span>Audience Analysis</span><span>AI Tools in Marketing</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Digital Tools</h3>
+            <div class="tool-list">
+              <div><strong>Microsoft Office</strong><span>Documents & presentations</span></div>
+              <div><strong>Microsoft Excel</strong><span>Organizing information</span></div>
+              <div><strong>Adobe Photoshop</strong><span>Basic visual editing</span></div>
+              <div><strong>Video Editing</strong><span>Video creation & preparation</span></div>
+            </div>
+          </div>
+
+          <div class="language-row">
+            <div><span>Arabic</span><strong>Mother tongue</strong></div>
+            <div><span>English</span><strong>Good proficiency</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="experience section" id="experience">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow"><span></span> Experience</p>
-          <h2>Growing through communication, content, and practical learning.</h2>
-          <p>A focused journey in social media, public relations, and audience-centered communication.</p>
+    <section class="section contact" id="contact">
+      <div class="container contact-card reveal">
+        <div class="contact-art" aria-hidden="true">
+          <span>✿</span><span>✦</span><span>♡</span>
         </div>
 
-        <div class="experience-layout">
-          <aside class="experience-summary reveal">
-            <span class="summary-label">Current direction</span>
-            <h3>Building a career in digital communication and public relations.</h3>
-            <p>Combining academic knowledge with creative thinking, organized communication, and a strong interest in connecting brands with people.</p>
-            <div class="experience-tags" aria-label="Professional interests">
-              <span>Content</span>
-              <span>Strategy</span>
-              <span>Public Relations</span>
-              <span>Community</span>
-            </div>
-          </aside>
-
-          <div class="experience-timeline">
-            <article class="experience-item reveal">
-              <div class="timeline-marker" aria-hidden="true"></div>
-              <div class="experience-meta">
-                <span>Present</span>
-                <span>Academic Experience</span>
-              </div>
-              <h3>Social Media & Public Relations</h3>
-              <p>Developing knowledge in strategic communication, audience engagement, media planning, brand reputation, and professional public relations.</p>
-            </article>
-
-            <article class="experience-item reveal">
-              <div class="timeline-marker" aria-hidden="true"></div>
-              <div class="experience-meta">
-                <span>Project-Based</span>
-                <span>Content & Campaigns</span>
-              </div>
-              <h3>Content Planning and Campaign Concepts</h3>
-              <p>Creating organized content ideas and communication concepts built around clear goals, suitable platforms, and audience needs.</p>
-            </article>
-
-            <article class="experience-item reveal">
-              <div class="timeline-marker" aria-hidden="true"></div>
-              <div class="experience-meta">
-                <span>Professional Focus</span>
-                <span>PR & Engagement</span>
-              </div>
-              <h3>Public Relations and Community Communication</h3>
-              <p>Strengthening skills in relationship-building, event communication, community interaction, and maintaining a positive public image.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="expertise section" id="expertise">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow"><span></span> Areas of Focus</p>
-          <h2>Helping ideas become clear, engaging communication.</h2>
-          <p>Core areas aligned with my studies and professional interests.</p>
-        </div>
-
-        <div class="cards-grid">
-          <article class="focus-card reveal">
-            <span class="card-number">01</span>
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0A8 8 0 0 0 4 12Zm8-5v5l3 2"/></svg>
-            </div>
-            <h3>Social Media Strategy</h3>
-            <p>Planning platform-focused communication with clear goals, consistent positioning, and audience awareness.</p>
-          </article>
-
-          <article class="focus-card reveal">
-            <span class="card-number">02</span>
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5h16v11H7l-3 3V5Zm4 4h8M8 12h5"/></svg>
-            </div>
-            <h3>Content & Campaigns</h3>
-            <p>Turning ideas into organized content concepts and campaigns that are easy to understand and remember.</p>
-          </article>
-
-          <article class="focus-card reveal">
-            <span class="card-number">03</span>
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Zm-3 9 2 2 4-4"/></svg>
-            </div>
-            <h3>Public Relations</h3>
-            <p>Supporting trust and reputation through thoughtful messaging, relationship-building, and professional communication.</p>
-          </article>
-
-          <article class="focus-card reveal">
-            <span class="card-number">04</span>
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M16 11a4 4 0 1 0-8 0m11 9v-2a5 5 0 0 0-5-5h-4a5 5 0 0 0-5 5v2M17 4a3 3 0 0 1 0 6m2 3a4 4 0 0 1 4 4v2"/></svg>
-            </div>
-            <h3>Community Engagement</h3>
-            <p>Listening to audiences, encouraging participation, and helping communities feel seen, heard, and valued.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <div class="container contact-panel reveal">
         <div class="contact-copy">
-          <p class="eyebrow light"><span></span> Get in Touch</p>
-          <h2>Let’s create something meaningful together.</h2>
-          <p>For opportunities, collaborations, or professional inquiries, contact me directly.</p>
+          <p class="eyebrow light"><span></span> Contact</p>
+          <h2>Let’s turn the next idea into a story worth sharing.</h2>
+          <p>Open to media, content, social media, public relations, and digital marketing opportunities.</p>
         </div>
 
         <div class="contact-links">
-          <a href="tel:+962797231584" class="contact-link">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11 11 0 0 0 3.5.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.4a1 1 0 0 1 1 1 11 11 0 0 0 .6 3.5 1 1 0 0 1-.2 1l-2.2 2.3Z"/></svg>
-            </span>
-            <span><small>Phone</small><strong>+962 79 723 1584</strong></span>
-          </a>
-
-          <a href="mailto:badarnehzain@gmail.com" class="contact-link">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3V5Zm1 1 8 7 8-7"/></svg>
-            </span>
+          <a href="mailto:badarnehzain@gmail.com">
+            <span class="contact-icon" aria-hidden="true">@</span>
             <span><small>Email</small><strong>badarnehzain@gmail.com</strong></span>
           </a>
-
-          <a href="https://wa.me/962797231584" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.7Zm-10.7-4c.2-.4.4-.4.7-.4h.4c.2 0 .4 0 .5.4l.7 1.8c.1.3.1.5-.1.7l-.6.7c-.2.2-.2.4-.1.6.5 1 1.2 1.8 2.2 2.4.3.2.5.2.7 0l.8-1c.2-.2.4-.3.7-.2l1.8.9c.3.1.5.2.5.4 0 .3-.1 1.4-.8 2-.7.7-1.7.8-2.2.7-.5 0-3.4-1.2-5.4-3.1-1.6-1.6-2.7-3.5-2.8-4.8-.1-.8.2-1.7.8-2.3.3-.3.6-.4.8-.4"/></svg>
-            </span>
+          <a href="tel:+962797231584">
+            <span class="contact-icon" aria-hidden="true">☎</span>
+            <span><small>Phone</small><strong>+962 79 723 1584</strong></span>
+          </a>
+          <a href="https://wa.me/962797231584" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">↗</span>
             <span><small>WhatsApp</small><strong>Start a conversation</strong></span>
           </a>
         </div>
@@ -239,10 +278,10 @@
   <footer class="footer">
     <div class="container footer-inner">
       <a class="brand footer-brand" href="#top">
-        <span class="brand-mark">ZB</span>
-        <span>Zain Badarneh</span>
+        <span class="brand-flower" aria-hidden="true">✦</span>
+        <span class="brand-name">Zain <em>Badarneh</em></span>
       </a>
-      <p>© <span id="year"></span> Zain Badarneh. All rights reserved.</p>
+      <p>© <span id="year"></span> Zain Badarneh. Crafted with care.</p>
       <a href="#top" class="back-to-top">Back to top ↑</a>
     </div>
   </footer>

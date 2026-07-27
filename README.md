@@ -1,45 +1,24 @@
 # Zain Badarneh Portfolio
 
-A responsive one-page personal portfolio for **Zain Badarneh**, focused on Social Media and Public Relations.
+A responsive one-page portfolio for Zain Badarneh, Journalist & Media Specialist.
 
 ## Files
 
-- `index.html` — website content and structure
-- `style.css` — responsive styling and animations
-- `script.js` — mobile navigation, scroll effects, and reveal animations
-- `.nojekyll` — ensures GitHub Pages serves the static files directly
+- `index.html` — website content
+- `style.css` — responsive design and animations
+- `script.js` — navigation, reveal effects, and subtle portrait interaction
+- `assets/zain-profile.jpg` — profile image extracted from Zain's CV
 
-## Run locally
+## GitHub Pages deployment
 
-Open `index.html` directly in a browser, or use VS Code Live Server.
+1. Copy all files into the repository root.
+2. Commit and push to the `main` branch.
+3. In GitHub: **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-## Deploy to GitHub Pages
-
-1. Create a new GitHub repository, for example `zain-portfolio`.
-2. Upload all files in this folder to the repository root.
-3. Open the repository **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. GitHub will publish the website at:
-   `https://YOUR-USERNAME.github.io/zain-portfolio/`
-
-## Contact details used
-
-- Phone: +962 79 723 1584
-- Email: badarnehzain@gmail.com
-
-## Profile image
-
-The hero portrait uses `assets/profile-image.jpg`. To use Zain's real photo, replace that file with the new image while keeping the same file name. A vertical portrait works best.
-
-## Experience section
-
-The experience entries are inside `index.html` under `<section id="experience">`. Replace the current academic/project entries with Zain's real job titles, organizations, dates, and responsibilities when available.
-
-## Publish updates
+## Update commands
 
 ```powershell
 git add .
-git commit -m "Add profile image and experience section"
+git commit -m "Redesign portfolio and add CV content"
 git push origin main
 ```
